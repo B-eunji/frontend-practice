@@ -107,9 +107,8 @@ Chrome DevTools의 Computed → Rendered Fonts에서 Inter가 실제로 적용�
 
 ### Continued development
 
-- 다양한 화면 너비에서 자연스럽게 작동하는 반응형 레이아웃 설계
-- CSS 간격과 크기를 체계적으로 관리하는 방법 학습
-- 시맨틱 HTML과 키보드 접근성을 고려한 UI 구현 연습
+- 반응형 전환 구간 검증: 현재 미디어 쿼리 기준인 432px를 중심으로 400~460px 구간을 1px 단위로 확인하고, 카드 Padding 변경 시 콘텐츠의 줄바꿈이나 높이가 갑자기 달라지는지 점검하기
+- CSS 간격 관리 개선: 카드와 프로필, 소셜 링크에서 사용하는 `padding`, `gap`, `margin` 값을 비교하고, 반복되는 값은 CSS 사용자 정의 속성으로 정리하기
 
 ### Useful resources
 
