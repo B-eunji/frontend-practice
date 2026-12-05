@@ -1,106 +1,133 @@
-# Frontend Mentor - Social links profile
+# Frontend Mentor - Social Links Profile Solution
 
-![Design preview for the Social links profile coding challenge](./preview.jpg)
+Frontend Mentor의 [Social Links Profile 챌린지](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ)를 HTML과 CSS로 구현한 프로젝트입니다.
 
-## Welcome! 👋
+제공된 디자인 이미지와 Style Guide를 기준으로 반응형 프로필 카드를 구현했습니다.
 
-Thanks for checking out this front-end coding challenge.
+## Table of contents
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Continued development](#continued-development)
+  - [Useful resources](#useful-resources)
+  - [AI Collaboration](#ai-collaboration)
+- [Author](#author)
 
-**To do this challenge, you need a basic understanding of HTML and CSS.**
+## Overview
 
-## The challenge
+### The challenge
 
-Your challenge is to build out this social links profile and get it looking as close to the design as possible.
+사용자는 다음 기능을 사용할 수 있어야 합니다.
 
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
+- 소셜 링크의 Hover 및 Focus 상태 확인
+- 모바일과 데스크톱에서 프로필 카드 확인
+- 키보드로 소셜 링크 탐색
 
-Your users should be able to: 
+### Screenshot
 
-- See hover and focus states for all interactive elements on the page
+![Social Links Profile 완성 화면](./assets/images/screenshot.png)
 
-### Want some support on the challenge? 
+### Links
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+- Live Site URL: [GitHub Pages](https://b-eunji.github.io/frontend-practice/html-css/03-social-links-profile/)
 
-## Where to find everything
+## My process
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+### Built with
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+- Semantic HTML5
+- CSS3
+- Flexbox
+- CSS Custom Properties
+- CSS Media Queries
+- CSS Pseudo-classes (`:hover`, `:focus-visible`)
+- Variable Fonts (`@font-face`)
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+### What I learned
 
-All the required assets for this project are in the `/assets` folder. The images are already exported for the correct screen size and optimized.
+**1. Figma 없이 디자인 이미지 분석하기**
 
-We also include variable and static font files for the required fonts for this project. You can choose to either link to Google Fonts or use the local font files to host the fonts yourself. Note that we've removed the static font files for the font weights that aren't needed for this project.
+이번 프로젝트에서는 Figma 파일 없이 데스크톱과 모바일 디자인 이미지를 비교하며 구현했습니다.
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+처음에는 카드의 정확한 크기를 파악하기 어려웠습니다. 디자인 이미지의 요소 간 비율을 확인하고, 브라우저에서 실제 구현 화면과 비교하며 너비와 Padding을 조절했습니다.
 
-## Using AI coding assistants
+데스크톱에서는 카드의 내부 Padding을 40px로 설정했습니다. 모바일에서는 24px로 조정해 버튼 너비와 텍스트 영역을 확보했습니다.
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+**2. CSS 사용자 정의 속성 활용**
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+이전 Blog Preview Card에서 학습한 CSS 변수를 이번 프로젝트에서는 처음부터 적용했습니다.
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+Style Guide의 색상 5개를 `:root`에서 정의하고 `var()`로 재사용했습니다.
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+```css
+:root {
+  --color-green: hsl(75, 94%, 57%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-grey-700: hsl(0, 0%, 20%);
+  --color-grey-800: hsl(0, 0%, 12%);
+  --color-grey-900: hsl(0, 0%, 8%);
+}
+```
 
-## Building your project
+**3. Variable Font 직접 적용**
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+제공된 Inter Variable Font 파일을 `@font-face`로 등록했습니다.
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+처음에는 `src`에 파일 경로만 작성했지만, 폰트 파일을 불러올 때 `url()`이 필요하다는 점을 배웠습니다.
 
-## Deploying your project
+```css
+@font-face {
+  font-family: 'Inter';
+  src: url("./assets/fonts/Inter-VariableFont_slnt,wght.ttf");
+  font-weight: 100 900;
+  font-style: normal;
+}
+```
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
+Chrome DevTools의 Computed → Rendered Fonts에서 Inter가 실제로 적용된 것을 확인했습니다.
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+**4. 반응형 레이아웃과 자연스러운 줄바꿈**
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
+카드에 `width`와 `max-width`를 사용하고, 모바일에서는 미디어 쿼리로 내부 여백을 변경했습니다.
 
-## Create a custom `README.md`
+320px, 375px, 390px, 430px 화면에서 레이아웃을 확인했습니다.
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+320px 화면에서는 자기소개가 두 줄로 표시됐습니다. 콘텐츠가 잘리거나 레이아웃이 깨진 것이 아니라 정상적인 줄바꿈이라는 점을 확인했습니다.
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+**5. 링크 상호작용과 접근성**
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+소셜 링크를 `ul`, `li`, `a`로 구성했습니다.
 
-## Submitting your solution
+마우스를 올리면 배경색과 글자색이 변경되도록 `:hover`를 적용했습니다. 키보드 포커스는 `:focus-visible`과 `outline`으로 표시했습니다.
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
+### Continued development
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+- 다양한 화면 너비에서 자연스럽게 작동하는 반응형 레이아웃 설계
+- CSS 간격과 크기를 체계적으로 관리하는 방법 학습
+- 시맨틱 HTML과 키보드 접근성을 고려한 UI 구현 연습
 
-## Sharing your solution
+### Useful resources
 
-There are multiple places you can share your solution:
+- [Frontend Mentor](https://www.frontendmentor.io/) - 챌린지 디자인 이미지와 Style Guide 참고
+- [MDN - CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) - CSS 변수 개념 복습
+- [MDN - @font-face](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face) - 로컬 폰트 등록 문법 참고
 
-1. Share your solution page in the **#finished-projects** channel of our [community](https://www.frontendmentor.io/community). 
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+### AI Collaboration
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
+ChatGPT를 HTML/CSS 학습과 코드 리뷰에 활용했습니다.
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
+- 직접 HTML 구조를 설계하고, 시맨틱 태그의 적절성을 검토받았습니다.
+- Flexbox, CSS 변수, Variable Font의 개념과 사용 방법을 질문했습니다.
+- 데스크톱과 모바일 구현 화면을 비교하고 개선할 부분을 확인했습니다.
+- 반응형 레이아웃과 Hover·Focus 스타일의 구현 방식을 검토받았습니다.
 
-## Got feedback for us?
+완성 코드를 생성하는 방식보다는 직접 작성한 코드를 바탕으로 피드백을 받는 방식으로 진행했습니다.
 
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
+## Author
 
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
-
-**Have fun building!** 🚀
+- GitHub - [B-eunji](https://github.com/B-eunji)
