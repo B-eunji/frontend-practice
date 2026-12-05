@@ -86,7 +86,7 @@ main{
 }
 
 .card > p{
-  margin-block: 24px;
+  margin-block: 30px 24px;
   text-align: center;
   font-weight: 400;
 }
@@ -106,7 +106,7 @@ main{
   justify-content: center;
 
   background-color: var(--color-grey-700);
-  padding:12px;
+  padding:14px;
   border-radius: 10px;
 
   font-weight: 600;
@@ -122,4 +122,10 @@ main{
 
 .social-links a:focus-visible{
   outline:auto;
+}
+
+@media (max-width: 432px){
+  .card{
+    padding:24px;
+  }
 }
