@@ -65,6 +65,7 @@ main{
   border-radius: 12px;
 }
 
+/* 카드 start 파트 */
 .card .start{
   display:flex;
   flex-direction: column;
@@ -79,4 +80,36 @@ main{
 
 .card .start p{
   line-height: 150%;
+}
+
+/* 카드 time 파트 */
+.time{
+  display: flex;
+  flex-direction: column;
+  width:100%;
+  padding:36px;
+  gap:16px;
+  background-color: var(--color-rose-50);
+  border-radius: 12px;
+}
+
+.time h2{
+  font-size:20px;
+  color:var(--color-rose-800);
+}
+
+.time ul{
+  padding-left: 24px;
+  line-height: 150%;
+}
+
+.time li{
+  padding-left: 16px;
+}
+.time li + li {
+  margin-top: 8px;
+}
+
+.time li::marker{
+  color: var(--color-rose-800);
 }
